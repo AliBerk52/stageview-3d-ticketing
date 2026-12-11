@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SeatView.Domain")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+28164a3cfb9a20c8bbc117360e5fe0b380d61bdb")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f021b6993b9ea2e71fa72264cf8df1c340c90467")]
 [assembly: System.Reflection.AssemblyProductAttribute("SeatView.Domain")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SeatView.Domain")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
