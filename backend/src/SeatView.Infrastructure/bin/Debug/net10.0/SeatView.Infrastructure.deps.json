@@ -1,0 +1,55 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "SeatView.Infrastructure/1.0.0": {
+        "dependencies": {
+          "SeatView.Application": "1.0.0"
+        },
+        "runtime": {
+          "SeatView.Infrastructure.dll": {}
+        }
+      },
+      "SeatView.Application/1.0.0": {
+        "dependencies": {
+          "SeatView.Domain": "1.0.0"
+        },
+        "runtime": {
+          "SeatView.Application.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "SeatView.Domain/1.0.0": {
+        "runtime": {
+          "SeatView.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SeatView.Infrastructure/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "SeatView.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "SeatView.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

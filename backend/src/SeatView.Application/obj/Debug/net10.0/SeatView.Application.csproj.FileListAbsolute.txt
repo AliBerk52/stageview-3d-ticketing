@@ -1,0 +1,16 @@
+C:\Users\HP\OneDrive\Masaüstü\MekanBoyutlama\stageview-3d-ticketing\backend\src\SeatView.Application\bin\Debug\net10.0\SeatView.Application.deps.json
+C:\Users\HP\OneDrive\Masaüstü\MekanBoyutlama\stageview-3d-ticketing\backend\src\SeatView.Application\bin\Debug\net10.0\SeatView.Application.dll
+C:\Users\HP\OneDrive\Masaüstü\MekanBoyutlama\stageview-3d-ticketing\backend\src\SeatView.Application\bin\Debug\net10.0\SeatView.Application.pdb
+C:\Users\HP\OneDrive\Masaüstü\MekanBoyutlama\stageview-3d-ticketing\backend\src\SeatView.Application\bin\Debug\net10.0\SeatView.Domain.dll
+C:\Users\HP\OneDrive\Masaüstü\MekanBoyutlama\stageview-3d-ticketing\backend\src\SeatView.Application\bin\Debug\net10.0\SeatView.Domain.pdb
+C:\Users\HP\OneDrive\Masaüstü\MekanBoyutlama\stageview-3d-ticketing\backend\src\SeatView.Application\obj\Debug\net10.0\SeatView.Application.csproj.AssemblyReference.cache
+C:\Users\HP\OneDrive\Masaüstü\MekanBoyutlama\stageview-3d-ticketing\backend\src\SeatView.Application\obj\Debug\net10.0\SeatView.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\OneDrive\Masaüstü\MekanBoyutlama\stageview-3d-ticketing\backend\src\SeatView.Application\obj\Debug\net10.0\SeatView.Application.AssemblyInfoInputs.cache
+C:\Users\HP\OneDrive\Masaüstü\MekanBoyutlama\stageview-3d-ticketing\backend\src\SeatView.Application\obj\Debug\net10.0\SeatView.Application.AssemblyInfo.cs
+C:\Users\HP\OneDrive\Masaüstü\MekanBoyutlama\stageview-3d-ticketing\backend\src\SeatView.Application\obj\Debug\net10.0\SeatView.Application.csproj.CoreCompileInputs.cache
+C:\Users\HP\OneDrive\Masaüstü\MekanBoyutlama\stageview-3d-ticketing\backend\src\SeatView.Application\obj\Debug\net10.0\SeatView.Application.sourcelink.json
+C:\Users\HP\OneDrive\Masaüstü\MekanBoyutlama\stageview-3d-ticketing\backend\src\SeatView.Application\obj\Debug\net10.0\SeatView.8FAD7A87.Up2Date
+C:\Users\HP\OneDrive\Masaüstü\MekanBoyutlama\stageview-3d-ticketing\backend\src\SeatView.Application\obj\Debug\net10.0\SeatView.Application.dll
+C:\Users\HP\OneDrive\Masaüstü\MekanBoyutlama\stageview-3d-ticketing\backend\src\SeatView.Application\obj\Debug\net10.0\refint\SeatView.Application.dll
+C:\Users\HP\OneDrive\Masaüstü\MekanBoyutlama\stageview-3d-ticketing\backend\src\SeatView.Application\obj\Debug\net10.0\SeatView.Application.pdb
+C:\Users\HP\OneDrive\Masaüstü\MekanBoyutlama\stageview-3d-ticketing\backend\src\SeatView.Application\obj\Debug\net10.0\ref\SeatView.Application.dll

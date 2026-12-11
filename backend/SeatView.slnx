@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SeatView.Api/SeatView.Api.csproj" />
+    <Project Path="src/SeatView.Application/SeatView.Application.csproj" />
+    <Project Path="src/SeatView.Domain/SeatView.Domain.csproj" />
+    <Project Path="src/SeatView.Infrastructure/SeatView.Infrastructure.csproj" />
+  </Folder>
+</Solution>
